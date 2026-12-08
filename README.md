@@ -1,28 +1,20 @@
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-# VolunteerHub – Community Volunteer Coordination Platform
+# Run and deploy your AI Studio app
 
-## About the Project
-VolunteerHub is a community-based platform that connects volunteers with local community activities.
+This contains everything you need to run your app locally.
 
-## Problem Statement
-Finding volunteers and coordinating community activities can be difficult. VolunteerHub helps people connect and participate in social activities.
+View your app in AI Studio: https://ai.studio/apps/ba3d1bec-17d2-4e5e-a314-e78ba1fc1d1e
 
-## Main Features
-- Volunteer registration
-- Community activity coordination
-- Tree planting activities
-- Neighborhood cleaning
-- Helping elderly people
-- Community participation
+## Run Locally
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
+**Prerequisites:**  Node.js
 
-## Project Objective
-To encourage community participation and make volunteering easier through a digital platform.
 
-## Developed By
-VolunteerHub Project Team
-  ****
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
